@@ -1,7 +1,6 @@
-import type { Route } from "./+types/home";
 import { Sample } from "./sample/sample";
 
-export function meta({}: Route.MetaArgs) {
+export function meta() {
   return [
     { title: "Sefufim" }
   ];
