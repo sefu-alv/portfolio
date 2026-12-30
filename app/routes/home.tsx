@@ -1,9 +1,7 @@
-import { Sample } from "./sample/sample";
+import { Sample } from './sample/sample';
 
 export function meta() {
-  return [
-    { title: "Sefufim" }
-  ];
+  return [{ title: 'Sefufim' }];
 }
 
 export default function Home() {
