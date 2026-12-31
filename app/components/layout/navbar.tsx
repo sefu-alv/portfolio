@@ -10,7 +10,7 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <nav className="relative w-full px-6 py-6 md:px-8">
+    <nav className="page-container relative w-full py-6 ">
       <div className="flex items-center justify-between">
         {/* Logo */}
         <NavLink
